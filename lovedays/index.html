@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>恋爱纪念日</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- PWA配置 -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💖</text></svg>">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+</head>
+<body>
+    <div class="container">
+        <div class="heart-icon"><i class="fas fa-heart"></i></div>
+        <h1>我们在一起已经</h1>
+        
+        <div class="days-count" id="daysCount">正在计算...</div>
+        <div class="days-text">天</div>
+
+        <div class="date-info">
+            <p><i class="far fa-calendar-plus"></i> 纪念日：<span id="startDate">未设置</span></p>
+            <p><i class="far fa-calendar-check"></i> 今天是：<span id="todayDate">--</span></p>
+        </div>
+
+        <div class="setup-box" id="setupBox">
+            <h3><i class="fas fa-cog"></i> 首次使用设置</h3>
+            <p>请选择你们在一起的开始日期：</p>
+            <input type="date" id="loveDateInput">
+            <button id="saveDateBtn">保存我们的纪念日</button>
+            <p class="small-note">保存后，页面将记住这个日期，下次打开自动计算。</p>
+        </div>
+
+        <p class="hint"><i class="fas fa-mobile-alt"></i> 提示：在iPhone Safari中，点击“分享” → “添加到主屏幕”，即可像App一样每天打开查看。</p>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
